@@ -1,12 +1,9 @@
 # Accessing the Prototype
-
-## Online/Web Access
-1) Click on the link under the 'Prototype Links' section which can be found in either the README.md file or Home Wiki page.
-
-## Offline Access [Requires Adobe XD]
-1) Download the file: HabitTrimmer_Mob_005.xd
-2) Open the file in Adobe XD.
-3) Use one of the Prototype Testing methods in Adobe XD to run it.
+Both methods of access are located in the 'Prototype Links' section which can be found in either the README.md file or Home Wiki page.
+* Online/Web Access (No Requirements)
+* Offline Access (Requires Adobe XD)
+  1) Open the file in Adobe XD.
+  2) Use one of the Prototype Testing methods in Adobe XD to run it.
 
 # Using the Prototype.
 ## Registering for an Account
