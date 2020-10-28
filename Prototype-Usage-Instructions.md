@@ -10,10 +10,7 @@
 
 # Using the Prototype.
 ## Registering for an Account
-![](https://public-v2links.adobecc.com/9d3a41ae-bdf8-4c63-735c-39d39448b419/component?params=component_id%3A474bddb8-e1ca-4761-a29c-a6358b4c82b6&params=version%3A0&token=1603942576_da39a3ee_3fbdae941649d1631c9a1c5adacbe488c8cb5924&api_key=CometServer1)
-
 1) At the Login screen, select the 'Register' button.
-
 2) At the Register screen, scroll down, and select  the 'Accept' button located at the bottom. You will be returned to the Login Screen if successful.
 
 ## Logging In
@@ -35,9 +32,22 @@ The Sidebar allows jumping to all other Primary Screens.
   * Selecting the 'Hours Spent Gaming' field allows recording of the User's gaming hours for that day (Weekly Hours would be calculated from Daily Hours).
 * Peers [Shows the list of Peers.]
   * Selecting a Peer will show their User Profile (with any Details not Hidden by them), and allow Contact with them via external Social Media links.
-* Counsellors [Shows the list of Peers.]
+* Counsellors [Shows the list of Counsellors.]
   * Selecting a Counsellor will show their User Profile (with any Details not Hidden by them), and allow Contact with them via external Social Media links.
-  * 
+* Account Settings [Allows altering of User Account settings, like Avatar, Password, Personal Details, and the Visibility of each Detail.]
+* Preferences [Allows altering of Visual Theme, and Notification settings.]
+* Log Out
+
+## Counsellor Account
+The Sidebar allows jumping to all other Primary Screens.
+* Home [Contains Frequently-Used Shortcuts]
+* Announcements [Shows any Announcements made by Counsellors.]
+  * Selecing 'New Post' allows a new Announcement to be posted.
+* Social Media [Shows the Social Media links of the Support Group or Organization.]
+* Peers [Shows the list of Peers.]
+  * Selecting a Peer will show their User Profile (with any Details not Hidden by them), and allow Contact with them via external Social Media links.
+* Counsellors [Shows the list of Counsellors.]
+  * Selecting a Counsellor will show their User Profile (with any Details not Hidden by them), and allow Contact with them via external Social Media links.
 * Account Settings [Allows altering of User Account settings, like Avatar, Password, Personal Details, and the Visibility of each Detail.]
 * Preferences [Allows altering of Visual Theme, and Notification settings.]
 * Log Out
