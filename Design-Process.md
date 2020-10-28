@@ -15,13 +15,31 @@ It was found that many cases of Videogame Addiction involved online games with h
 
 ### Support Groups
 It was found that Support Groups have the following benefits to them [3]:
-* Discovering like-minded Peers who can share experiences and advice amongst each other **(Keyword: Connectedness)**.
-* Expressing one's own feelings/thoughts **(Keyword: Relief)**.
+* Discovering like-minded Peers who can share experiences and advice amongst each other [4] **(Keyword: Connectedness)**.
+* Expressing one's own feelings/thoughts [4] **(Keyword: Relief)**.
 * Learning about oneself, their condition, and how it can be dealt with **(Keyword: Knowledge)**.
 * Improving one's Social Skills **(Keyword: Confidence)**.
 * Provide an opportunity for one to help others with the same problem as oneself **(Keyword: Satisfaction)**.
 
-Further supporting this, Alcoholics Anonymous [4] states that Addicts are more likely to trust and subsequently listen to their fellow Peers. 
+Further supporting this, Alcoholics Anonymous [4] states that Addicts are more likely to trust and subsequently listen to their fellow Peers **(Keyword: Connectedness)**. 
+
+On another note, it is claimed that spiritualistic (e.g.: religous) methods of rehabiliation are not fully accepted by all types of people [5]. Hence, Support Groups are more accessible to a wider variety of people if they are not enforcing any specific beliefs or ways of life **(Keyword: Tolerance)**.
+
+One of the more important discoveries gained from the Research is that the influence of social interactions within Support Groups (such as with cases of positive peer pressure) can incentivize people to develop positive/productive habits [4], which can help to oppose the negative habits associated with Addiction **(Keyword: Motivation)**.
+
+However, it is stated that the need to share personal information to recieve aid from Support Groups may discourage certain people from joining them [4] **(Keyword: Anonymity)**. 
 
 # 2) Idea Implementation
 blah blah blah
+
+
+# References
+[1] A. Jorgenson, R. Hsiao and C. Yen, "Internet Addiction and Other Behavioral Addictions", Child and Adolescent Psychiatric Clinics of North America, vol. 25, no. 3, pp. 509-520, 2016. Available: 10.1016/j.chc.2016.03.004 [Accessed 28 October 2020].
+
+[2] M. Griffiths, "Videogame Addiction: Fact or Fiction?", Children's Learning in a Digital World, pp. 85-103. Available: 10.1002/9780470696682.ch4 [Accessed 28 October 2020].
+
+[3] D. Susman, "9 Benefits of Support Groups", David Susman PhD, 2020. [Online]. Available: http://davidsusman.com/2015/04/23/9-benefits-of-support-groups/. [Accessed: 28- Oct- 2020].
+
+[4] W. Woo, "Communicating Social Support in Smartphone-Based Addiction Support Groups: Seeking, Giving, and Receiving Emotional Support and their Effects on Alcoholism Treatment", Doctor of Philosophy (Mass Communications), University Of Wisconsin-Madison, 2014.
+
+[5] S. M. Barton-Bellessa, "Addiction-Specific Support Groups", Encyclopedia of Community Corrections. SAGE Publications, Inc., pp. 3 - 5, 2012.
