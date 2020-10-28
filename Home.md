@@ -4,8 +4,12 @@ Welcome to the HabitTrimmer wiki!
 ## Promotional Poster
 [POSTER]
 
-## Prototype Links:
+## Prototype:
+### Link:
 https://xd.adobe.com/view/9d3a41ae-bdf8-4c63-735c-39d39448b419-eb0b/
+
+### Instructions:
+https://github.com/RayUziCrow/HabitTrimmer/wiki/Prototype-Usage-Instructions
 
 ## Summary:
 ### Problem Space
