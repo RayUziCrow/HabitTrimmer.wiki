@@ -14,9 +14,8 @@ https://github.com/RayUziCrow/HabitTrimmer/raw/main/HabitTrimmer_Mob_005.xd
 ### Instructions:
 https://github.com/RayUziCrow/HabitTrimmer/wiki/Prototype-Usage-Instructions
 
-## Summary:
-### Problem Space
-blah blah blah
+## Summary of Problem Space:
+https://github.com/RayUziCrow/HabitTrimmer/wiki/Summary-of-Problem-Space
 
 ## Process
 blah blah blah
