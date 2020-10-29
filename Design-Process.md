@@ -4,6 +4,8 @@
  2) [Idea Implementation](https://github.com/RayUziCrow/HabitTrimmer/wiki/Design-Process/_edit#2-idea-implementation)
      * [Connectedness, Relief, Knowledge, Satisfaction](https://github.com/RayUziCrow/HabitTrimmer/wiki/Design-Process/_edit#connectedness-relief-knowledge-satisfaction)
      * [Confidence, Tolerance, Anonymity](https://github.com/RayUziCrow/HabitTrimmer/wiki/Design-Process/_edit#confidence-tolerance-anonymity)
+ 3) [Feedback](https://github.com/RayUziCrow/HabitTrimmer/wiki/Design-Process/_edit#feedback)
+ 4) [References](https://github.com/RayUziCrow/HabitTrimmer/wiki/Design-Process/_edit#references)
 
 # 1) Research
 Desk Research (Literature, Websites) was performed on 2 aspects of the Problem Space; the subject of Videogame Addiction itself, and the relevance of Support Groups to the issue, as the Group's previous discoveries on the Problem Space indicated that Videogame Addiction could be caused by personal problems. Thus, it was concluded that utilizing the power of Support Groups (as they are effective at dealing with problems relating to mental wellbeing) was the best path to focus on.
@@ -58,6 +60,9 @@ It was decided that HabitTrimmer would accomplish this by providing Users the op
 
 ![](https://github.com/RayUziCrow/HabitTrimmer/blob/main/wiki/ideas/HiddenInfo.png)
 ![](https://github.com/RayUziCrow/HabitTrimmer/blob/main/wiki/ideas/ProfileAnon.png)
+
+# Feedback
+The initial Design attempted to include basic Social Media functionalities (e.g.: Chat, Voice Call features). The Feedback recieved was that these features were not entirely necessary due to the existence of other existing Systems that can perform similar functions better. The suggestion was to link HabitTrimmer to these existing Systems instead.
 
 # References
 [1] A. Jorgenson, R. Hsiao and C. Yen, "Internet Addiction and Other Behavioral Addictions", Child and Adolescent Psychiatric Clinics of North America, vol. 25, no. 3, pp. 509-520, 2016. Available: 10.1016/j.chc.2016.03.004 [Accessed 28 October 2020].
