@@ -5,33 +5,32 @@
    * Presented Results of Domain Research (Videogame Addiction)
      * Feedback: Research on Support Groups and their effects.
 
-**3) Domain Research 02**
+**3) Group Discussion 01**
+   * Support Groups - How to Research?
+
+**4) Domain Research 02**
    * Videogame Addiction
    * Support Groups
 
-**4) Prototype Development**
+**5) Prototype Development**
    * Initial Concept Design
-     * Login
-     * Peer Menu
-     * Peer Planner
-     * Status Report
-     * Peer List
-     * Peer Details
+     * Peer Account (Task Planner, Status Report)
      * Account Settings
-     * Preferences
-     * Chat
-     * Voice Call
+     * Basic Social Media Functionality (Chat, Voice Call)
    * Implementation for Testing
 
-**5) StandUp 02**
+**6) StandUp 02**
    * Presented Prototype
      * Feedback: Social Media functionality redundant - Omit from final version.
 
-**6) Prototype Rework**
+**7) Group Discussion 02**
+   * Potential Testing Avenues
+
+**8) Prototype Rework**
    * Omitted: Social Media functionalities (Chat, Voice Call)
    * Modified: Peer Planner, Contact functionality
    * Added: Counsellor Menu, Announcements
 
-**7) Finalization**
+**9) Finalization**
    * Wiki Pages added.
    * Promotional Poster created.
