@@ -2,7 +2,7 @@
 Welcome to the HabitTrimmer wiki!
 
 ## Promotional Poster
-[POSTER]
+![](https://github.com/RayUziCrow/HabitTrimmer/blob/main/wiki/promo/poster.png)
 
 ## Prototype:
 * Online/Web:
