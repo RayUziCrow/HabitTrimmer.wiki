@@ -62,6 +62,8 @@ It was decided that HabitTrimmer would accomplish this by providing Users the op
 ![](https://github.com/RayUziCrow/HabitTrimmer/blob/main/wiki/ideas/ProfileAnon.png)
 
 # Feedback
+The initial Design Concept included a Rewards System for completed Tasks. However, the feedback recieved indicated that such a System could itself potentially create an alternate addiction towards it, even if it did help combat Videogame Addiction.
+
 The initial Design attempted to include basic Social Media functionalities (e.g.: Chat, Voice Call features). The Feedback recieved was that these features were not entirely necessary due to the existence of other existing Systems that can perform similar functions better. The suggestion was to link HabitTrimmer to these existing Systems instead.
 
 # References
