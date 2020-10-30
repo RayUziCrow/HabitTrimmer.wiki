@@ -3,7 +3,9 @@
 
 **2) StandUp 01**
    * Presented Results of Domain Research (Videogame Addiction)
-     * Feedback: Research on Support Groups and their effects.
+     * Feedback: 
+       * Research on Support Groups and their effects.
+       * Beware of gamifying System (may simply create an alternate addiction).
 
 **3) Group Discussion 01**
    * Support Groups - How to Research?
